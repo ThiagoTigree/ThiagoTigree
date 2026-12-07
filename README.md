@@ -1,7 +1,7 @@
 <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" width="300" align="right">
 
 <p align="left">
-  Olá — eu sou Thiago Mendes. Minha stack principal é JavaScript e C, ultilixando múltiplas linguagens na mesma aplicação, misturando conhecimentos como shell script, estrutura de sistemas e coordenação de múltiplos agentes IA, realizando atividades como manutenção de sites e venda de serviços relacionados a Sites.<br>
+  Olá — eu sou Thiago Mendes. Minha stack principal é JavaScript e C, ultilixando múltiplas linguagens na mesma aplicação, misturando conhecimentos como shell script, estrutura de sistemas e coordenação de múltiplos agentes IA, realizando atividades como manutenção de sites e venda de serviços relacionados a Sites, com um trabalho fixo de técnico de suporte/helpdesk.<br>
   No momento estou estudando e desenvolvendo projetos pessoais para fortalecer minhas habilidades em back-end e aplicações web.
 </p>
 
