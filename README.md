@@ -16,6 +16,12 @@
   💼 Ferramentas e atividades: <strong>Vscode como IDE principal,Postman para configurar APIs,ultilizando runtime's como node.js e frameworks como express para praticar minhas habilidades em backend e web development </strong>
 </p>
 
+### 📂 Projetos que eu construí
+
+| | Projeto | O que eu fiz  |  Stack |
+|---|---|---|---|
+| **Plataforma de Estudos** | Plataforma contendo aulas de diversas aulas e de várias categorias, como back-end,front-end,QA,DevOps e etc | Sistema onde tudo é controlado pelo painel de Admin, das aulas até o usuário, qual tipo de plano e etc | Node · Express  · EJS · MySql 
+
 <p align="left">
   💌 Para entrar em contato, use meu email ou redes sociais abaixo:
 </p>
